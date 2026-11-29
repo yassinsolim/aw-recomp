@@ -1,0 +1,46 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Call of Duty: Advanced Warfare",
+  "wikidata": "Q16743064",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "original": {
+    "region": "USA/Europe",
+    "revision": "executable version 10, no title update; game disc and install disc both needed",
+    "serial": "41560914"
+  },
+  "project": "AW Recompiled",
+  "status": "in-progress",
+  "targets": [
+    "Android",
+    "Windows"
+  ],
+  "toolchain": "XenonRecomp",
+  "approach": "Static recompilation of the Xbox 360 executables with XenonRecomp, built on the player's own device from their own disc, with a small runtime standing in for the console (Vulkan graphics, audio, controllers)",
+  "maintainers": [
+    {
+      "name": "yassinsolim",
+      "link": "https://github.com/yassinsolim"
+    }
+  ],
+  "links": [
+    {
+      "label": "Discord",
+      "url": "https://yassin.app/discord"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/yassinsolim/aw-recomp/releases"
+    }
+  ],
+  "help": [
+    "Playing a campaign level from start to finish (none yet by a person)",
+    "Exo Survival and Exo Zombies rounds by normal play",
+    "Testing on devices other than a Snapdragon with an Adreno GPU"
+  ],
+  "notes": "The newest and least played port: the campaign, multiplayer and Exo Survival start and play on the AYN Thor and Retroid Pocket Flip 2 (119 and 60 FPS), but no level has been played through by a person yet; read the README's Known limits. Needs both of your own discs (game and install). The Windows build is made with setup\\setup.cmd from your own disc images. Unofficial fan project, no game data in the repository.",
+  "x-executable-sha256": {
+    "default.xex": "a8b1e99c27d6d03a0b0700e6eada1e7d24ee4b194e3c9fa844f16c25f8376a73",
+    "default_mp.xex": "3ef96359f96ee7994e43de70f56a9c2a019d5b841f11318ca2dffdb717b265f8"
+  }
+}
